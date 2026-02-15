@@ -11,4 +11,8 @@ fun main() {
     changeable = "awe"
     println(name)
     println(changeable)
+
+    val unsigned_byte : UByte = 9u
+    println(unsigned_byte)
+
 }
