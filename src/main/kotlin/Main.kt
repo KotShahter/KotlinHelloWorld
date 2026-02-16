@@ -15,4 +15,7 @@ fun main() {
     val unsigned_byte : UByte = 9u
     println(unsigned_byte)
 
+    val signed_byte : Byte = 9
+    println(signed_byte)
+
 }
