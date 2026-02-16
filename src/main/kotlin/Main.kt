@@ -18,4 +18,9 @@ fun main() {
     val signed_byte : Byte = 9
     println(signed_byte)
 
+    if (name is String)
+    {
+        println("$name is string. Its length is ${name.length}") //Smart casting
+    }
+
 }
