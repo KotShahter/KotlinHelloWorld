@@ -105,4 +105,15 @@ fun main() {
     kart.intern() //Вписываем в стринг ПУЛ, а ссылка то остается та, что была, поэтому карт показывает на карт
     kat.intern()
     println(kat.intern() === kart.intern())
+
+
+    var age = 10;
+    val myAge = "My age is $age"
+
+    println(myAge)
+
+    val namePerson = readLine();
+    val surnamePerson = readLine();
+
+    println("${namePerson?.first()}. $surnamePerson")
 }
