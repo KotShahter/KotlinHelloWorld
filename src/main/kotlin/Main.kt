@@ -84,7 +84,7 @@ fun main() {
 
     val myArray = arrayOf(1, 2, 3, 4, 5)
     val myArray2 = arrayOf(1, 2, 3, 4, 5)
-    println(myArray.size)
+    println(myArray == myArray2)
 
     val myArrayInt = intArrayOf(1, 2, 3, 4, 5)
     println(myArrayInt.size)
@@ -97,4 +97,12 @@ fun main() {
     println(myString.equals(myString2))
     println(myString === myString2)
 
+    println("Kat stuff")
+    val kat = "kat"
+    val kart = String("kat".toCharArray())
+
+    println(kat === kart)
+    kart.intern() //Вписываем в стринг ПУЛ, а ссылка то остается та, что была, поэтому карт показывает на карт
+    kat.intern()
+    println(kat.intern() === kart.intern())
 }
