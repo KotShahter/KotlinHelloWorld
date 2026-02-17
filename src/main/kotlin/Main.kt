@@ -65,4 +65,36 @@ fun main() {
     {
         println(x)
     }
+
+    when (x.toString()) //switch case
+    {
+        "r" -> println("r")
+        "q" -> println("q")
+        else -> println("whatever")
+    }
+
+    changeable = when (changeable.toString())
+    {
+        "r" -> "r"
+        "q" -> "q"
+        else -> "hahaha"
+    }
+
+    println(changeable)
+
+    val myArray = arrayOf(1, 2, 3, 4, 5)
+    val myArray2 = arrayOf(1, 2, 3, 4, 5)
+    println(myArray.size)
+
+    val myArrayInt = intArrayOf(1, 2, 3, 4, 5)
+    println(myArrayInt.size)
+
+    val myString = "123"
+    val myString2 = String("123".toCharArray())
+
+    //println(myArray.equals(myArray2))
+    println(myString == myString2)
+    println(myString.equals(myString2))
+    println(myString === myString2)
+
 }
