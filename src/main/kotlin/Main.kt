@@ -112,6 +112,12 @@ fun main() {
     println(myAge)
     println(sum(1, 2))
     println(sum1(1, 3))
+    println()
+
+    sum2(2, 3, 1, 2, 3, 4, 5, 123)
+
+    val aray = intArrayOf(1, 2, 3, 4, 5, 6)
+    sum2(*aray)
 }
 
 fun myFunction(p1: Int, p2: String) : Nothing
@@ -124,4 +130,9 @@ fun sum (S1: Int, S2: Int) : Int =  (S1 + S2)
 fun sum1 (S1: Int, S2: Int) : Int
 {
     return S1 + S2
+}
+
+fun sum2 (vararg S2: Int)
+{
+    for (x in S2) println("S2 = $x")
 }
