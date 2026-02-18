@@ -106,14 +106,22 @@ fun main() {
     kat.intern()
     println(kat.intern() === kart.intern())
 
-
     var age = 10;
     val myAge = "My age is $age"
 
     println(myAge)
+    println(sum(1, 2))
+    println(sum1(1, 3))
+}
 
-    val namePerson = readLine();
-    val surnamePerson = readLine();
+fun myFunction(p1: Int, p2: String) : Nothing
+{
+    println(123)
+    throw Exception()
+}
 
-    println("${namePerson?.first()}. $surnamePerson")
+fun sum (S1: Int, S2: Int) : Int =  (S1 + S2)
+fun sum1 (S1: Int, S2: Int) : Int
+{
+    return S1 + S2
 }
